@@ -1,0 +1,12 @@
+# 學分管理工具
+
+> 東海大學學分與選課管理工具，純靜態網頁，個人紀錄存在使用者的瀏覽器，不經過伺服器。
+
+## 功能頁
+
+- [課程資料庫](modules/courses.html): 從東海課程資訊網匯入課程，管理選修課程庫與修課紀錄
+- [課表產生器](modules/timetable.html): 從已選課程排出每週課表
+- [學分 / 勞作中心](modules/credits.html): 檢核畢業學分與勞作時數
+- [老師評價](modules/reviews.html): 記錄課程名稱、教師、評分與心得
+- [加權成績試算](modules/grades.html): 依學分數試算加權平均
+- [獎助 / 實習追蹤](modules/scholarships.html): 追蹤獎助學金與實習
